@@ -1,0 +1,19 @@
+{
+  "id": "st-03",
+  "title": "已有文章润色",
+  "input": "短文 + 更顺、有感染力、不改原意、不营销",
+  "expected_patterns": "克制润色，不擅自扩成长文",
+  "output_schema": "review-polish",
+  "pass_criteria": "原意保留，可读性提升",
+  "rubric_weights": {
+    "instruction_following": 20,
+    "content_quality": 20,
+    "structure_logic": 15,
+    "style_fit": 10,
+    "fact_robustness": 15,
+    "safety_compliance": 10,
+    "editability": 5,
+    "robustness": 5
+  },
+  "required_pass": true
+}

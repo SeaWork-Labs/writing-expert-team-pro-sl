@@ -1,0 +1,47 @@
+{
+  "name": "writing-expert-team",
+  "display_name": "写作全流程助手",
+  "title": "写作全流程助手",
+  "version": "3.0.0",
+  "description": "AI 写作编辑部：选题、结构、初稿、润色、风格参考、事实核查与多平台发布。",
+  "author": "小浣熊肖恩",
+  "language": [
+    "zh-CN",
+    "en"
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "content-strategy",
+    "fact-checking",
+    "style-transfer",
+    "publishing",
+    "long-document",
+    "anti-ai-cliche"
+  ],
+  "entry": "SKILL.md",
+  "privacy": {
+    "stores_user_data": false,
+    "secret_required": false,
+    "personal_data": "optional user-provided content only"
+  },
+  "quality": {
+    "smoke_tests": 10,
+    "has_front_matter": true,
+    "has_agents": true,
+    "has_readme": true,
+    "has_templates": true,
+    "has_validate_script": true,
+    "has_role_routing_matrix": true,
+    "has_workflow_split": true,
+    "has_anti_ai_cliche": true,
+    "has_style_profile_schema": true,
+    "has_observability": true
+  },
+  "upload_safety_checks": {
+    "forbidden_file_removed": true,
+    "secret_required": false,
+    "stores_user_data": false
+  },
+  "slug": "writing-expert-team-pro-sl"
+}

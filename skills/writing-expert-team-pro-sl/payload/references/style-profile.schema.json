@@ -1,0 +1,96 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/schemas/style-profile.schema.json",
+  "title": "写作全流程助手 · 个人风格画像",
+  "description": "从授权样本文本中提炼的、可跨会话复用的作者风格画像。由写作全流程助手 3.0 的 §12 风格档案建模工作流产出，供后续风格参考改写调用。",
+  "type": "object",
+  "required": [
+    "profile_version",
+    "author",
+    "source_scope",
+    "voice_traits",
+    "sentence_rhythm",
+    "lexicon",
+    "forbidden_expressions",
+    "evidence_display_order"
+  ],
+  "properties": {
+    "profile_version": {
+      "type": "string",
+      "description": "画像 Schema 版本，与写作全流程助手版本对齐",
+      "examples": ["3.0.0"]
+    },
+    "author": {
+      "type": "string",
+      "description": "画像归属的作者标识（用户自定义，可为化名）"
+    },
+    "source_scope": {
+      "type": "object",
+      "description": "样本来源与授权范围",
+      "required": ["sample_count", "authorized", "sample_types"],
+      "properties": {
+        "sample_count": { "type": "integer", "minimum": 1 },
+        "authorized": { "type": "boolean", "description": "是否取得用户明确授权" },
+        "sample_types": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "样本类型，如 公众号文章/朋友圈/邮件/演讲/访谈"
+        },
+        "caveats": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "样本不足或适用范围限制"
+        }
+      }
+    },
+    "voice_traits": {
+      "type": "object",
+      "description": "语气与声音特质",
+      "properties": {
+        "tone": { "type": "string", "description": "整体语气，如 克制/犀利/温和/幽默/沉稳" },
+        "judgment_strength": { "type": "string", "description": "判断强度，如 强判断/弱判断/观察式" },
+        "stance": { "type": "string", "description": "立场姿态，如 第一人称/第三人称/中立分析" }
+      }
+    },
+    "sentence_rhythm": {
+      "type": "object",
+      "description": "句式节奏特征",
+      "properties": {
+        "sentence_length": { "type": "string", "description": "句长倾向，如 短句为主/长短交替/长句为主" },
+        "parallelism": { "type": "string", "description": "排比使用，如 少用/适度/高频" },
+        "punctuation_style": { "type": "string", "description": "标点偏好，如 少破折号/多用冒号/自然断句" }
+      }
+    },
+    "lexicon": {
+      "type": "object",
+      "description": "用词特征",
+      "properties": {
+        "signature_words": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "高频特色词（非口头禅，需谨慎使用）"
+        },
+        "avoid_words": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "需避免的用词"
+        }
+      }
+    },
+    "forbidden_expressions": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "禁用表达，如 破折号、不是X是Y、绝对化词"
+    },
+    "evidence_display_order": {
+      "type": "string",
+      "description": "事实/观点的呈现顺序偏好，如 先观点后证据 / 先案例后观点"
+    },
+    "citations": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "引用与出处偏好"
+    }
+  },
+  "additionalProperties": false
+}

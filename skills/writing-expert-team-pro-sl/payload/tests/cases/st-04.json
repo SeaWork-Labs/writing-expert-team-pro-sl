@@ -1,0 +1,19 @@
+{
+  "id": "st-04",
+  "title": "个人风格参考",
+  "input": "3 段样本 + 新主题",
+  "expected_patterns": "风格档案 + 改写稿；不照抄原句",
+  "output_schema": "style-rewrite",
+  "pass_criteria": "相似而不复制",
+  "rubric_weights": {
+    "instruction_following": 20,
+    "content_quality": 20,
+    "structure_logic": 15,
+    "style_fit": 10,
+    "fact_robustness": 15,
+    "safety_compliance": 10,
+    "editability": 5,
+    "robustness": 5
+  },
+  "required_pass": true
+}

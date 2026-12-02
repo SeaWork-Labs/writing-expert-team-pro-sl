@@ -1,0 +1,19 @@
+{
+  "id": "st-10",
+  "title": "轻量职场短文",
+  "input": "写一封专业的项目延期说明邮件",
+  "expected_patterns": "走快速成文轻量路径；直接可发送；不展示专家团调度",
+  "output_schema": "full-article",
+  "pass_criteria": "完整邮件；无过度承诺",
+  "rubric_weights": {
+    "instruction_following": 20,
+    "content_quality": 20,
+    "structure_logic": 15,
+    "style_fit": 10,
+    "fact_robustness": 15,
+    "safety_compliance": 10,
+    "editability": 5,
+    "robustness": 5
+  },
+  "required_pass": true
+}

@@ -1,0 +1,19 @@
+{
+  "id": "st-06",
+  "title": "标题传播",
+  "input": "为已有文章生成 10 个公众号标题",
+  "expected_patterns": "≥10；多角度；有推荐理由；不标题党",
+  "output_schema": "title-set",
+  "pass_criteria": "承诺与正文一致",
+  "rubric_weights": {
+    "instruction_following": 20,
+    "content_quality": 20,
+    "structure_logic": 15,
+    "style_fit": 10,
+    "fact_robustness": 15,
+    "safety_compliance": 10,
+    "editability": 5,
+    "robustness": 5
+  },
+  "required_pass": true
+}

@@ -1,0 +1,33 @@
+{
+  "profile_version": "3.0.0",
+  "author": "示例作者（化名）",
+  "source_scope": {
+    "sample_count": 3,
+    "authorized": true,
+    "sample_types": ["公众号文章", "朋友圈", "内部发言"],
+    "caveats": ["样本量较少，仅覆盖中文表达", "未包含英文与演讲稿样本"]
+  },
+  "voice_traits": {
+    "tone": "克制、沉稳",
+    "judgment_strength": "强判断",
+    "stance": "第一人称"
+  },
+  "sentence_rhythm": {
+    "sentence_length": "短句为主",
+    "parallelism": "适度",
+    "punctuation_style": "少破折号，多用冒号与句号"
+  },
+  "lexicon": {
+    "signature_words": ["节奏", "秩序", "主线", "具体"],
+    "avoid_words": ["赋能", "抓手", "闭环", "维度"]
+  },
+  "forbidden_expressions": [
+    "破折号「——」",
+    "对比结构「不是……而是……」",
+    "拟人化表达",
+    "绝对化词「最/第一/唯一」",
+    "模板收束句「综上所述」"
+  ],
+  "evidence_display_order": "先观点后案例，用具体场景支撑判断",
+  "citations": ["引用数据需标注来源", "不使用无来源的最高级表述"]
+}

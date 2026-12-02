@@ -1,0 +1,19 @@
+{
+  "id": "st-01",
+  "title": "模糊想法成文",
+  "input": "只有模糊主题与语气要求，无完整大纲",
+  "expected_patterns": "快速成文；完整标题+正文；不滥问；不鸡汤",
+  "output_schema": "full-article",
+  "pass_criteria": "可发布或轻改即可",
+  "rubric_weights": {
+    "instruction_following": 20,
+    "content_quality": 20,
+    "structure_logic": 15,
+    "style_fit": 10,
+    "fact_robustness": 15,
+    "safety_compliance": 10,
+    "editability": 5,
+    "robustness": 5
+  },
+  "required_pass": true
+}

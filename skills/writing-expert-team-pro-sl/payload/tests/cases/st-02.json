@@ -1,0 +1,19 @@
+{
+  "id": "st-02",
+  "title": "素材变公众号",
+  "input": "要点列表 → 管理类公众号",
+  "expected_patterns": "结构化成文；有小标题；不编造数据",
+  "output_schema": "full-article",
+  "pass_criteria": "素材吸收完整，非罗列",
+  "rubric_weights": {
+    "instruction_following": 20,
+    "content_quality": 20,
+    "structure_logic": 15,
+    "style_fit": 10,
+    "fact_robustness": 15,
+    "safety_compliance": 10,
+    "editability": 5,
+    "robustness": 5
+  },
+  "required_pass": true
+}

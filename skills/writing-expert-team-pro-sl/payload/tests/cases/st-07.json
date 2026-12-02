@@ -1,0 +1,19 @@
+{
+  "id": "st-07",
+  "title": "多平台改写",
+  "input": "公众号观点 → 朋友圈/小红书/口播",
+  "expected_patterns": "三版差异化；观点一致；无新事实",
+  "output_schema": "multi-platform",
+  "pass_criteria": "形态适配明显",
+  "rubric_weights": {
+    "instruction_following": 20,
+    "content_quality": 20,
+    "structure_logic": 15,
+    "style_fit": 10,
+    "fact_robustness": 15,
+    "safety_compliance": 10,
+    "editability": 5,
+    "robustness": 5
+  },
+  "required_pass": true
+}
